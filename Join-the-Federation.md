@@ -52,7 +52,7 @@ You should pick a port, a storage point, and register it as a service.
 
 After this is done, [send an email](mailto:indycast@googlegroups.com) to [the mailing list](https://groups.google.com/d/forum/indycast) with your configuration file and the IP address of the server you are running on.
 
-I'll run `server_test.py` on the IP with the sent configuration file and if successful, add the callsign in the DNS record and put you on the list as a supported station. 
+I'll run `server_test.py` on the IP with the sent configuration file and if successful, add the callsign in the indycast.net DNS record and put you on the list as a supported station. 
 
 Additionally, `server_health.py` will be hitting you up once a day to make sure that everything is going OK and retrieve anonymous popularity metrics.
 
