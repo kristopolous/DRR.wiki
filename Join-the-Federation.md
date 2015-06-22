@@ -24,7 +24,7 @@ There's two modes, full and on-demand
 
 ### Full
 
-This system preemptively downloads the entire stream to disk 24/7 and then slices the files according to the podcast requests coming in.  The benefit of a full-archiver is that someone who just subscribed has historic content and can immediately listen to a historic episode.
+This system preemptively downloads the entire stream to disk 24/7 and then slices the files according to the podcast requests coming in.  The benefit of a full-archiver is that someone who just subscribed has historic content and can immediately listen to a past episode.
  
 Presuming a 128k web-stream, the requirements of a full-archiver are as follows:
 
