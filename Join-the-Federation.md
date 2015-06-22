@@ -28,24 +28,32 @@ This system preemptively downloads the entire stream to disk 24/7 and then slice
  
 Presuming a 128k web-stream, the requirements of a full-archiver are as follows:
 
- * ~50GB downlink/month for full-stream archiving
- * upstream depending on the number of subscriptions (a 1 hour show is ~ 50MB)
- * presuming 7 day archiving, ~10GB free
+ * Downstream: ~50GB month.
+ * Upstream: depends on the number of subscriptions (a 1 hour show is ~215MB/month)
+ * Disk: ~10GB presuming 7 day archiving.
 
 ### On-Demand
 
-This system registers an intent in an SQLite3 database when a request for a certain stream is received.  Then it downloads only the period of interest.  If a request for a previous intent doesn't come in in 45 days, the SQLite3 engine expires it and no longer records that region.
+This system registers an intent in an SQLite3 database when a request for a certain stream is received.  Then it downloads only the period of interest.  If a request for a previous intent doesn't come again in 45 days, the SQLite3 engine expires the intent and no longer records that region.
 
-This model scales directly with the level of interest in a particular station.  The demands could be as little as 115MB a month if there is 1 user interested in 1 half-an-hour weekly show.
+This model scales with the level of interest in a particular station.  The demands could be as little as 110MB a month if there only interest in a single half-an-hour weekly show.
 
-If there are overlaps or multiple people requesting the same asset, it is of course only recorded once.
-
-Total requests exceeding 4 hours a day are extraordinarily rare so realistically, you can take the above numbers and divide by 6 to estimate the presumptive high-end.
+Practically speaking, total requests exceeding 21 distinct hours a week are extraordinarily rare so you can plausibly claim it's 6.25GB/down & 1.25GB/disk.
 
 ## The stream
 
-Generally speaking, any publicly accessible stream will do.  Most radio stations have a "listen live" button and then a link to listen with an external player ... that's probably the link you need.
+Generally speaking, any publicly accessible stream will do.  Most radio stations have a "listen with external player" link on their website ... that's probably the link you need.
 
 ## The server
 
-You should pick a port and a storage point then (todo: register it as a service). 
+You should pick a port, a storage point, and register it as a service.
+
+# Joining the federation
+
+After this is done, [send an email](mailto:indycast@googlegroups.com) to [the mailing list](https://groups.google.com/d/forum/indycast) with your configuration file and the IP address of the server you are running on.
+
+I'll run `server_test.py` on the ip with the configuration file and make sure everything checks out and then I'll add the callsign you are supporting in the DNS record and put you on the list as a supported station. 
+
+There is a script called `server_health.py` that is running on one of my servers which will request a daily health report from your server to make sure that everything is going OK.
+
+Thanks and welcome to indycast.
