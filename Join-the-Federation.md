@@ -1,4 +1,4 @@
-Hello and thank you for your interest in indycast.  If you are a technical computer person, you can join the federation by reading below.
+Thanks for your interest in indycast.  If you are a technical computer person, you can join the federation by reading below.
 
 If you aren't, then feel free to donate and help us.
 
