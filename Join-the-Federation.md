@@ -12,11 +12,23 @@ The server is one multi-threaded script which does all the things necessary: `in
 Here's an example `indy_config.txt`:
 
     callsign=kpcc
+    long=-118.117447
+    lat=34.143368
     mode=full
     stream=http://live.scpr.org/kpcclive/
     port=3499
     storage=/var/radio
     archivedays=7
+
+## Callsign
+
+The callsign is the station that's being described in this configuration file.  
+
+## long/lat
+
+**These are important** parameters that describe the local time-zone of the station so that when, for example, a user requests a 2pm show, we can convert from UTC time to when the 2pm show aired.
+
+We humans of course don't know these numbers.  I used [this service](http://www.latlong.net/) where I can type in a location and get these values.  These values in turn, hit up the goog's [timezone api](https://developers.google.com/maps/documentation/timezone/) at most once a day to coordinate things.  Yes, this means there may be some confusing multi-hour windows ... but let's just toss that in the wind for now. 
 
 ## Modes
 
