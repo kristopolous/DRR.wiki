@@ -28,7 +28,7 @@ The callsign is the station that's being described in this configuration file.
 
 **These are important** parameters that describe the local time-zone of the station so that when, for example, a user requests a 2pm show, we can convert from UTC time to when the 2pm show aired.
 
-We humans of course don't know these numbers.  I used [this service](http://www.latlong.net/) where I can type in a location and get these values.  These values in turn, hit up the goog's [timezone api](https://developers.google.com/maps/documentation/timezone/) at most once a day to coordinate things.  Yes, this means there may be some confusing multi-hour windows ... but let's just toss that in the wind for now. 
+We humans of course don't know these numbers.  I used [this service](http://www.latlong.net/) where I can type in a location and get these values.  These values in turn, hit up the goog's [timezone api](https://developers.google.com/maps/documentation/timezone/) at most once a day to coordinate things.  Yes, this means there may be some wrong multi-hour windows at the daylight savings turnover ... but let's just toss that in the wind for now. It's really not worth hitting up the goog more often just to make sure this doesn't happen.
 
 ## Modes
 
