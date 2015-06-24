@@ -11,6 +11,7 @@ The server is one multi-threaded script which does all the things necessary: `in
 ### Configuration
 Here's an example `indy_config.txt`:
 
+    [Main]
     callsign=kpcc
     long=-118.117447
     lat=34.143368
@@ -24,7 +25,7 @@ Here's an example `indy_config.txt`:
 
 The callsign is the station that's being described in this configuration file.  
 
-## long/lat
+## Long/Lat
 
 **These are important** parameters that describe the local time-zone of the station so that when, for example, a user requests a 2pm show, we can convert from UTC time to when the 2pm show aired.
 
