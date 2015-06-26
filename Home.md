@@ -1,1 +1,14 @@
-Welcome to the DRR wiki!
+Indycast is a DVR for independent radio. 
+
+You can use it to transform a broadcast into a podcast for later listening.
+
+Stations are supported through the generosity of a volunteer network of servers around the world.
+
+You can help by
+
+ * [Fixing bugs in the software](https://github.com/kristopolous/DRR/issues)
+ * [Giving us money](https://github.com/kristopolous/DRR/wiki/Monetary-Donation)
+ * [Running a server](https://github.com/kristopolous/DRR/wiki/Join-the-Federation)
+ * [Giving us an account on an existing server](https://github.com/kristopolous/DRR/wiki/How-To-Donate).
+
+Thanks for your interest!
