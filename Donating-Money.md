@@ -1,8 +1,10 @@
 Thanks.  Here's how the money you give will be spent:
 
- * 100% - VPS nodes through whoever is currently the cheapest provider
+ * 100% - VPS nodes through whoever is currently the cheapest provider^1 
 
 ![Chart](http://i.imgur.com/oyuO9kZ.png)
+
+^1 The provider **must** support net-neutrality, an open-internet, and preferably be a member of the EFF, FSF, and/or GNU.
 
 ## Balance
 <table>
