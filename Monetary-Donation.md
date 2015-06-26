@@ -14,7 +14,7 @@ No. Hiring a lawyer for that paperwork is about $300.  We have to file articles 
 
 So here's what happens:
 
- * You can use the donate button on [http://indycast.net/#donate] or just deposit it into kristopolous@yahoo.com.
+ * You can use the donate button on [the website](http://indycast.net/#donate) or just deposit it into kristopolous@yahoo.com.
  * I'll update the list of donators, dates, and amounts on this page.
  * I'll deduct that amount from the recurring costs.
 
