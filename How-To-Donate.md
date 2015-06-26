@@ -12,7 +12,7 @@ We can run as many or as few stations on a server as desired given these bounds.
 Create an account on your server and put this [public key](https://github.com/kristopolous/DRR/blob/master/misc/indycast.pub) in the `~/.ssh/authorized_keys`.  Then [send an email](mailto:indycast@googlegroups.com) to [the mailing list](https://groups.google.com/d/forum/indycast) with the:
 
  * username
- * ip address
+ * IP address
  * how many stations you'd like to support
  * specific stations (if you have a preference).
 
