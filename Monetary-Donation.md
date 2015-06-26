@@ -9,7 +9,7 @@ The current cost is $10/month and we've been running for 1 month. We are at -$10
 ## Balance
 <table>
 <tr><td>Month</td><td>Cost</td><td>Revenue</td><td>Net</td></tr>
-<tr><td>June</td><td>$10</td><td>$0</td><td style='color:red'>-$10</td></tr>
+<tr><td>June 2015</td><td>$10</td><td>$0</td><td style='color:red'>-$10</td></tr>
 <tr><td>Balance</td><td>$10</td><td>$0</td><td style='color:red'>-$10</td></tr>
 </table>
 
