@@ -5,3 +5,7 @@ Thanks.  Here's how the money you give will be spent:
 The current cost is $10/month and we've been running for 1 month. We are at -$10.  This will be updated as more numbers come in.
 
 <img src=http://i.imgur.com/wgGEfUh.png>
+
+## Is it tax-deductible?
+
+No. Hiring a lawyer for that paperwork is about $300.  We have to file articles of incorporation, go to court, etc ... running the servers is more important than spending the money on that.  If you want to either pay for the legal effort or if you are a lawyer that does this and wants to do it for us, then please [send an email](mailto:indycast@googlegroups.com) to [the mailing list](https://groups.google.com/d/forum/indycast).
