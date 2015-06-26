@@ -7,8 +7,8 @@ Stations are supported through the generosity of a volunteer network of servers 
 You can help by
 
  * [Fixing bugs in the software](https://github.com/kristopolous/DRR/issues)
- * [Giving us money](https://github.com/kristopolous/DRR/wiki/Monetary-Donation)
+ * [Giving us money](https://github.com/kristopolous/DRR/wiki/Donating-Money)
  * [Running a server](https://github.com/kristopolous/DRR/wiki/Join-the-Federation)
- * [Giving us an account on an existing server](https://github.com/kristopolous/DRR/wiki/How-To-Donate).
+ * [Giving us an account on an existing server](https://github.com/kristopolous/DRR/wiki/Donating-Servers).
 
 Thanks for your interest!
