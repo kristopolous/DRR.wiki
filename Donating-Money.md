@@ -14,7 +14,7 @@ Thanks.  Here's how the money you give will be spent:
 <tr><td>Balance</td><td>$10</td><td>$0</td><td style='color:red'>-$10</td></tr>
 </table>
 
-## Donating through paypal
+## Donating through PayPal
 
  1. Use the donate button on [the website](http://indycast.net/#donate) or just deposit it into kristopolous@yahoo.com.
  1. I'll update the list of donators, dates, and amounts on this page.
