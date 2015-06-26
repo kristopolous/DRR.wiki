@@ -4,7 +4,13 @@ Thanks.  Here's how the money you give will be spent:
 
 The current cost is $10/month and we've been running for 1 month. We are at -$10.  This will be updated as more numbers come in.
 
-<img src=http://i.imgur.com/wgGEfUh.png>
+<img src=http://i.imgur.com/oyuO9kZ.png>
+
+## Balance
+<table>
+<tr><td>Month</td><td>Cost</td><td>Revenue</td><td>Net</td></tr>
+<tr><td>June</td><td>$10</td><td>0</td><td>-10</td></tr>
+</table>
 
 ## Is it tax-deductible?
 
