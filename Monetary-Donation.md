@@ -2,7 +2,7 @@ Thanks.  Here's how the money you give will be spent:
 
  * 100% - VPS nodes through whoever is currently the cheapest provider
 
-![Chart](http://i.imgur.com/oyuO9kZm.png)
+![Chart](http://i.imgur.com/oyuO9kZ.png)
 
 ## Balance
 <table>
