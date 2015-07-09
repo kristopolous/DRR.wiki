@@ -11,7 +11,8 @@ Thanks.  Here's how the money you give will be spent:
 <table>
 <tr><td>Month</td><td>Cost</td><td>Revenue</td><td>Net</td></tr>
 <tr><td>June 2015</td><td>$10</td><td>$0</td><td style='color:red'>-$10</td></tr>
-<tr><td>Balance</td><td>$10</td><td>$0</td><td style='color:red'>-$10</td></tr>
+<tr><td>July 2015</td><td>$10</td><td>$0</td><td style='color:red'>-$10</td></tr>
+<tr><td>Balance</td><td>$10</td><td>$0</td><td style='color:red'>-$20</td></tr>
 </table>
 
 ## Donating through PayPal
