@@ -10,9 +10,9 @@ Thanks.  Here's how the money you give will be spent:
 ## Balance
 <table>
 <tr><td>Month</td><td>Cost</td><td>Revenue</td><td>Net</td></tr>
-<tr><td>June 2015</td><td>$40</td><td>$0</td><td style='color:red'>-$10</td></tr>
-<tr><td>July 2015</td><td>$40</td><td>$0</td><td style='color:red'>-$10</td></tr>
-<tr><td>Balance</td><td>$80</td><td>$0</td><td style='color:red'>-$80</td></tr>
+<tr><td>June 2015</td><td>$60</td><td>$0</td><td style='color:red'>-$60</td></tr>
+<tr><td>July 2015</td><td>$60</td><td>$0</td><td style='color:red'>-$60</td></tr>
+<tr><td>Balance</td><td>$120</td><td>$0</td><td style='color:red'>-$120</td></tr>
 </table>
 
 For more information see [the current architecture](https://github.com/kristopolous/DRR/wiki/Current-Architecture)
