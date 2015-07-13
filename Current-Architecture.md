@@ -12,7 +12,7 @@ Currently there are 9 stations which are maintained as follows:
 <tr><td>kvrx</td><td>1GB Digital Ocean</td><td>$10<sup>*</sup></td><td></td></tr>
 <tr><td>kcrw</td><td>1.28GB prgmr</td><td>$0</td><td>Donated machine</td></tr>
 </table>
-Total monthly bill: $50.
+Total monthly bill: $60.
 ----
 
-<sup>*</sup> - These servers are piggy-backing on servers run for other clients ... I would like this to not be the case ... 
+<sup>*</sup> - These servers are piggy-backing on servers run for other clients ... I would like this to not be the case and instead run them dedicated.
