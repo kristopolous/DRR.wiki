@@ -15,6 +15,8 @@ Thanks.  Here's how the money you give will be spent:
 <tr><td>Balance</td><td>$80</td><td>$0</td><td style='color:red'>-$80</td></tr>
 </table>
 
+For more information see [the current architecture](https://github.com/kristopolous/DRR/wiki/Current-Architecture)
+
 ## Donating through PayPal
 
  1. Use the donate button on [the website](http://indycast.net/#donate) or just deposit it into kristopolous@yahoo.com.
