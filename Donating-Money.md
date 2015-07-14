@@ -15,7 +15,7 @@ Thanks.  Here's how the money you give will be spent:
 <tr><td>Balance</td><td>$120</td><td>$0</td><td style='color:red'>-$120</td></tr>
 </table>
 
-For more information see [the current architecture](https://github.com/kristopolous/DRR/wiki/Current-Architecture)
+For more information on these numbers see [the current network with maintainers and cost](https://github.com/kristopolous/DRR/wiki/Current-Architecture)
 
 ## Donating through PayPal
 
