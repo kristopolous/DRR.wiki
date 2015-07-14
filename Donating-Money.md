@@ -5,7 +5,7 @@ Thanks.  Here's how the money you give will be spent:
 ![Chart](http://i.imgur.com/oyuO9kZ.png)
 
 <hr>
-<sup>1</sup> The provider **must** support net-neutrality, an open-internet, and preferably be a member of the EFF, FSF, and/or GNU.
+<sup>1</sup> The provider **must** support [Net Neutrality](https://en.wikipedia.org/wiki/Net_neutrality), an [Open Internet](https://www.fcc.gov/openinternet), and preferably be a member of the [EFF](https://www.eff.org/), [FSF](http://www.fsf.org/), and/or [GNU](https://www.gnu.org/home.en.html).
 
 ## Balance
 <table>
