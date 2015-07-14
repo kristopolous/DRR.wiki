@@ -43,7 +43,7 @@ Generally speaking, any publicly accessible MP3 stream will do (must be mp3, ogg
 
 There's two modes, full and on-demand
 
-### Full
+### Full (Default)
 
 This system preemptively downloads the entire stream to disk 24/7 and then slices the files according to the podcast requests coming in.  The benefit of a full-archiver is that someone who just subscribed has historic content and can immediately listen to a past episode.
  
@@ -61,12 +61,15 @@ This model scales with the level of interest in a particular station.  The deman
 
 Practically speaking, total requests exceeding 21 distinct hours a week are extraordinarily rare so you can plausibly claim it's 6.25GB/down & 1.25GB/disk.
 
+## Additional Information
+
+The [server has its own readme](https://github.com/kristopolous/DRR/tree/master/server) with installation instructions.  Their are also more options supported (with sensible defaults provided) that you shouldn't have to touch.  You can see these in the `read_config` function in the [main server python](https://github.com/kristopolous/DRR/blob/master/server/indy_server.py) script.
 
 ## The server
 
 You should pick a port, a storage point, and register it as a service.
 
-# Joining the federation
+# Joining the Federation
 
 After this is done, [send an email](mailto:indycast@googlegroups.com) to [the mailing list](https://groups.google.com/d/forum/indycast) with your configuration file and the IP address of the server you are running on.
 
