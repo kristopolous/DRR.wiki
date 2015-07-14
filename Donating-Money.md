@@ -1,6 +1,6 @@
 Thanks.  Here's how the money you give will be spent:
 
- * 100% - VPS nodes through whoever is currently the cheapest provider<sup>1</sup>
+ * 100% - VPS nodes (which is the type of computer server we need) through whoever is currently the cheapest provider<sup>1</sup>
 
 ![Chart](http://i.imgur.com/oyuO9kZ.png)
 
