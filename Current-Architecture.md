@@ -13,7 +13,8 @@ Currently there are 9 stations which are maintained as follows:
 <tr><td>kcrw</td><td>1.28GB prgmr</td><td>$0</td><td>Donated machine</td><td>''</td></tr>
 </table>
 Total monthly bill: $60
-Current balance: 2 * 60 = $120
+
+Current balance: 2 * 60 = **$120**
 
 All the money is being paid by the Founder.  I need your help. [Here's how to donate](https://github.com/kristopolous/DRR/wiki/Donating-Money)
 
