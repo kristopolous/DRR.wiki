@@ -1,4 +1,4 @@
-Currently there are 9 stations which are maintained as follows:
+Currently the stations are maintained as follows:
 
 <table>
 <tr><td>Station</td><td>Machine</td><td>Monthly Cost</td><td>Notes</td><td>Maintainer</td></tr>
