@@ -38,7 +38,7 @@ Then there is cloud storage, which is currently Microsoft Azure, which is the mo
 
 Total monthly bill: $64.37
 
-Current balance: $60 + 63.37 = **$124.37**
+Current balance: $60 + $64.37 = **$124.37**
 
 All the money is being paid by the Founder.  I need your help. [Here's how to donate](https://github.com/kristopolous/DRR/wiki/Donating-Money)
 
