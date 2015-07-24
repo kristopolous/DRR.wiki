@@ -5,10 +5,10 @@ Currently the stations are maintained as follows:
 <tr><td>kxlu</td><td>1GB Linode</td><td>$10</td><td>Using signup credit through Oct 2015</td><td>kristopolous</td></tr>
 <tr><td>kpcc</td><td>1GB Linode</td><td>$0</td><td>Same as kxlu</td><td>''</td></tr>
 <tr><td>kpfk</td><td>1GB Linode</td><td>$0</td><td>Same as kxlu</td><td>''</td></tr>
-<tr><td>kdvs</td><td>2GB Digital Ocean</td><td>$20</td><td></td><td>''</td></tr>
 <tr><td>wxyc</td><td>1.28GB prgmr</td><td>$0</td><td>Donated machine</td><td>''</td></tr>
 <tr><td>wcbn</td><td>1GB Digital Ocean</td><td>$10</td><td></td><td>''</td></tr>
 <tr><td>wfmu</td><td>1GB Digital Ocean</td><td>$10</td><td></td><td>''</td></tr>
+<tr><td>kdvs</td><td>1GB Digital Ocean</td><td>$0</td><td>Same as wfmu</td><td>''</td></tr>
 <tr><td>kzsu</td><td>1GB Digital Ocean</td><td>$0</td><td>Same as wfmu</td><td>''</td></tr>
 <tr><td>kvrx</td><td>1GB Digital Ocean</td><td>$10</td><td></td><td>''</td></tr>
 <tr><td>kcrw</td><td>1.28GB prgmr</td><td>$0</td><td>Same as wxyc</td><td>''</td></tr>
@@ -36,9 +36,11 @@ Then there is cloud storage, which is currently Microsoft Azure, which is the mo
  Cost     $4.37/month
 </pre>
 
-Total monthly bill: $64.37
+Total monthly bill: $44.37
 
-Current balance: $60 + $64.37 = **$124.37**
+Current balance: $60 + $44.37 = **$104.37**
+
+(New cost-sensitive architecture decisions are leading to a bill reduction.)
 
 All the money is being paid by the Founder.  I need your help. [Here's how to donate](https://github.com/kristopolous/DRR/wiki/Donating-Money)
 
