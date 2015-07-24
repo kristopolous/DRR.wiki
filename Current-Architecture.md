@@ -16,29 +16,29 @@ Currently the stations are maintained as follows:
 </table>
 Then there is cloud storage, which is currently Microsoft Azure, which is the most price competitive @ $0.024/gig as of july/2015.  The current montly costs there are:
 <pre>
-$ ./cloud.py -c ~/cloudcreds.cfg             
- Station  Files  Space (GB)
-----------------------------
-12: kcrw  1314   17.022
-11: kdvs  1531   20.660
-10: kpcc  1640   10.363
- 9: kpfk   481    1.663
- 8: kspc   475    6.415
- 7: kvrx   480    9.544
- 6: kxlu  1653   21.943
- 5: kzsu  1571   19.505
- 4: wcbn  1468   18.820
- 3: wfmu   508    6.871
- 2: wxyc  1494   19.577
- 1: wzrd     0    0.000
-----------------------------
- Total    12615  152.384 GB
- Cost     $3.66/month
+./cloud.py 
+ Station   Files   Space (GB)
+-----------------------------
+12: kcrw   1390    17.915
+11: kdvs   1727    23.319
+10: kpcc   1709    10.825
+ 9: kpfk    548     1.888
+ 8: kspc    539     7.295
+ 7: kvrx   1533    30.612
+ 6: kxlu   1729    22.955
+ 5: kzsu   1727    20.378
+ 4: wcbn   1534    19.682
+ 3: wfmu    573     7.764
+ 2: wxyc   1494    19.577
+ 1: wzrd      5     0.010
+-----------------------------
+ Total    14508   182.221 GB
+ Cost     $4.37/month
 </pre>
 
-Total monthly bill: $63.66
+Total monthly bill: $64.37
 
-Current balance: $60 + 63.66 = **$123.66**
+Current balance: $60 + 63.37 = **$124.37**
 
 All the money is being paid by the Founder.  I need your help. [Here's how to donate](https://github.com/kristopolous/DRR/wiki/Donating-Money)
 
