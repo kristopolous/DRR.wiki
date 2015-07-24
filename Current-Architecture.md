@@ -36,9 +36,9 @@ Then there is cloud storage, which is currently Microsoft Azure, which is the mo
  Cost     $4.37/month
 </pre>
 
-Total monthly bill: $44.37
+Total monthly bill: $34.37
 
-Current balance: $60 + $44.37 = **$104.37**
+Current balance: $60 + $34.37 = **$94.37**
 
 (New cost-sensitive architecture decisions are leading to a bill reduction.)
 
