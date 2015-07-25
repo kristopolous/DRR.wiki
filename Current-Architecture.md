@@ -12,6 +12,7 @@ Currently the stations are maintained as follows:
 <tr><td>kzsu</td><td>1GB Digital Ocean</td><td>$0</td><td>Same as wfmu</td><td>''</td></tr>
 <tr><td>kvrx</td><td>1GB Digital Ocean</td><td>$10</td><td></td><td>''</td></tr>
 <tr><td>wxyc</td><td>1.28GB prgmr</td><td>$0</td><td>Donated machine</td><td>''</td></tr>
+<tr><td>wzrd</td><td>1.28GB prgmr</td><td>$0</td><td>Same as wxyc</td><td>''</td></tr>
 <tr><td>kcrw</td><td>1.28GB prgmr</td><td>$0</td><td>Same as wxyc</td><td>''</td></tr>
 <tr><td>kspc</td><td>1.28GB prgmr</td><td>$0</td><td>Same as wxyc</td><td>''</td></tr>
 </table>
