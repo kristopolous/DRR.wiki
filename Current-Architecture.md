@@ -16,29 +16,28 @@ Currently the stations are maintained as follows:
 </table>
 Then there is cloud storage, which is currently Microsoft Azure, which is the most price competitive @ $0.024/gig as of july/2015.  The current montly costs there are:
 <pre>
-./cloud.py 
  Station   Files   Space (GB)
 -----------------------------
-12: kcrw   1390    17.915
-11: kdvs   1727    23.319
-10: kpcc   1709    10.825
- 9: kpfk    548     1.888
- 8: kspc    539     7.295
- 7: kvrx   1533    30.612
- 6: kxlu   1729    22.955
- 5: kzsu   1727    20.378
- 4: wcbn   1534    19.682
- 3: wfmu    573     7.764
- 2: wxyc   1494    19.577
- 1: wzrd      5     0.010
+12: kcrw    835    10.886
+11: kdvs    902    12.156
+10: kpcc   1729    11.316
+ 9: kpfk    667     2.279
+ 8: kspc    629     8.517
+ 7: kvrx   1619    32.495
+ 6: kxlu   1785    22.465
+ 5: kzsu   1893    21.900
+ 4: wcbn   1653    21.215
+ 3: wfmu    692     9.365
+ 2: wxyc    247     3.137
+ 1: wzrd    122     0.416
 -----------------------------
- Total    14508   182.221 GB
- Cost     $4.37/month
+ Total    12773   156.146 GB
+ Cost     $3.75/month
 </pre>
 
-Total monthly bill: $34.37
+Total monthly bill: $33.75
 
-Current balance: $60 + $34.37 = **$94.37**
+Current balance: $60 + $33.75 = **$93.75**
 
 (New cost-sensitive architecture decisions are leading to a bill reduction.)
 
