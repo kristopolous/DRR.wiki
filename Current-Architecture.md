@@ -19,11 +19,12 @@ Then there is cloud storage, which is currently Microsoft Azure, which is the mo
 <pre>
  Station   Files   Space (GB)
 -----------------------------
-12: kcrw    835    10.886
-11: kdvs    902    12.156
-10: kpcc   1729    11.316
- 9: kpfk    667     2.279
- 8: kspc    629     8.517
+13: kcrw    835    10.886
+12: kdvs    902    12.156
+11: kpcc   1729    11.316
+10: kpfk    667     2.279
+ 9: kspc    629     8.517
+ 8: kusf      0     0.000
  7: kvrx   1619    32.495
  6: kxlu   1785    22.465
  5: kzsu   1893    21.900
