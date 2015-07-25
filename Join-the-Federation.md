@@ -65,7 +65,7 @@ The [server has its own readme](https://github.com/kristopolous/DRR/tree/master/
 
 ## The server
 
-You should pick a port, a storage point, and register it as a service.
+You should pick a port and register it as a service.
 
 # Joining the Federation
 
