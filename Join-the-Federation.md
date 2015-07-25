@@ -18,8 +18,6 @@ Here's an example configuration file:
     stream=http://live.scpr.org/kpcclive/
     mode=full
     port=3499
-    storage=~/radio
-    archivedays=7
 
 ## Callsign ** Required **
 
