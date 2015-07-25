@@ -5,6 +5,7 @@ Currently the stations are maintained as follows:
 <tr><td>kxlu</td><td>1GB Linode</td><td>$10</td><td>Using signup credit through Oct 2015</td><td>kristopolous</td></tr>
 <tr><td>kpcc</td><td>1GB Linode</td><td>$0</td><td>Same as kxlu</td><td>''</td></tr>
 <tr><td>kpfk</td><td>1GB Linode</td><td>$0</td><td>Same as kxlu</td><td>''</td></tr>
+<tr><td>kusf</td><td>1GB Linode</td><td>$0</td><td>Same as kxlu</td><td>''</td></tr>
 <tr><td>wcbn</td><td>1GB Digital Ocean</td><td>$10</td><td></td><td>''</td></tr>
 <tr><td>wfmu</td><td>1GB Digital Ocean</td><td>$10</td><td></td><td>''</td></tr>
 <tr><td>kdvs</td><td>1GB Digital Ocean</td><td>$0</td><td>Same as wfmu</td><td>''</td></tr>
