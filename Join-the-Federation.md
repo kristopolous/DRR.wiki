@@ -31,7 +31,7 @@ We humans of course don't know these numbers.  I use [this service](http://www.l
 
 ## Stream ** Required **
 
-Generally speaking, any publicly accessible MP3 stream will do (must be mp3, ogg is not supported).  Most radio stations have a "listen with external player" link on their website ... that's probably the link you need. Currently the following formats are supported:
+Generally speaking, any publicly accessible MP3 or AAC stream will do.  Most radio stations have a "listen with external player" link on their website ... that's probably the link you need. Currently the following formats are supported:
 
  * pls, example: http://media.kcrw.com/live/kcrwlive.pls
  * m3u, example: http://169.237.101.239:8000/kdvs128.m3u
