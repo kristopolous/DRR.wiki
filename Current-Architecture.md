@@ -21,22 +21,23 @@ Then there is cloud storage, which is currently Microsoft Azure, which is the mo
 <pre>
  Station   Files   Space (GB)
 -----------------------------
-13: kcrw    885    11.531
-12: kdvs    953    12.819
-11: kpcc   1781    11.657
-10: kpfk    717     2.445
- 9: kspc    677     9.146
- 8: kusf      0     0.000
- 7: kvrx   1668    33.456
- 6: kxlu   1707    22.488
- 5: kzsu   2025    22.542
- 4: wcbn   1703    21.847
- 3: wfmu    740     9.993
- 2: wxyc    296     3.776
- 1: wzrd    169     0.580
+14: kcrw   1366    17.709
+13: kdvs   1474    19.835
+12: kpcc   1985    13.072
+11: kpfk   4983     4.069
+10: krvm      0     0.000
+ 9: kspc    888    11.927
+ 8: kusf    417     5.641
+ 7: kvrx   2296    46.244
+ 6: kxlu   1918    25.231
+ 5: kzsu   3262    29.593
+ 4: wcbn   2237    28.777
+ 3: wfmu   1273    17.201
+ 2: wxyc      6     0.069
+ 1: wzrd    705     2.406
 -----------------------------
- Total    13321   162.280 GB
- Cost     $3.89/month
+ Total    22810   221.775 GB
+ Cost     $5.32/month
 </pre>
 
 Total monthly bill: $23.89
