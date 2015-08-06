@@ -34,7 +34,7 @@ Generally speaking, any publicly accessible MP3 or AAC stream will do.  Most rad
 
  * pls, example: http://media.kcrw.com/live/kcrwlive.pls
  * m3u, example: http://169.237.101.239:8000/kdvs128.m3u
- * direct mp3 stream
+ * direct mp3 or aac stream
 
 ## Modes
 
