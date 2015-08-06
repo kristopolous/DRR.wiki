@@ -16,7 +16,6 @@ Here's an example configuration file:
     long=-118.117447
     lat=34.143368
     stream=http://live.scpr.org/kpcclive/
-    mode=full
     port=3499
 
 ## Callsign ** Required **
@@ -44,20 +43,21 @@ There's two modes, full and on-demand
 ### Full (Default)
 
 This system preemptively downloads the entire stream to disk 24/7 and then slices the files according to the podcast requests coming in.  The benefit of a full-archiver is that someone who just subscribed has historic content and can immediately listen to a past episode.
+
+This mode is the awesome one which allows people to 
+
+ * listen to arbitrary historical time slices
+ * scrub and rewind live radio
+
+It's really a nice assurance that when you are in your car listening to the radio, you don't have to worry about missing anything because everything is being conveniently archived for you.  
  
-Presuming a 128k web-stream, the requirements of a full-archiver are as follows:
-
- * Downstream: ~50GB month.
- * Upstream: depends on the number of subscriptions (a 1 hour show is ~215MB/month)
- * Disk: ~10GB presuming 7 day archiving.
-
 ### On-Demand
 
-This system registers an intent in an SQLite3 database when a request for a certain stream is received.  Then it downloads only the period of interest.  If a request for a previous intent doesn't come again in 45 days, the SQLite3 engine expires the intent and no longer records that region.
+If you must, there's a lamer, more efficient system.
+
+On-Demand mode registers an intent in an SQLite3 database when a request for a certain stream is received.  Then it downloads only the period of interest.  If a request for a previous intent doesn't come again in 45 days, the SQLite3 engine expires the intent and no longer records that region.
 
 This model scales with the level of interest in a particular station.  The demands could be as little as 110MB a month if there only interest in a single half-an-hour weekly show.
-
-Practically speaking, total requests exceeding 21 distinct hours a week are extraordinarily rare so you can plausibly claim it's 6.25GB/down & 1.25GB/disk.
 
 ## Additional Information
 
