@@ -65,7 +65,7 @@ The [server has its own readme](https://github.com/kristopolous/DRR/tree/master/
 
 ## The server
 
-You should pick a port and register it as a service.
+You should pick a port.  I recommend the station's frequency followed by a zero ... such as 8990 for a station broadcasting at say, 89.9
 
 # Joining the Federation
 
