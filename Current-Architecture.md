@@ -9,7 +9,6 @@ Currently the stations are maintained as follows:
 <tr><td>kvrx</td><td>1GB Digital Ocean</td><td>$10</td><td>billable</td><td>''</td></tr>
 <tr><td>wcbn</td><td></td><td>$0</td><td>sames as kvrx</td><td>''</td></tr>
 <tr><td>kvrm</td><td></td><td>$0</td><td>sames as kvrx</td><td>''</td></tr>
-<tr><td>wers</td><td></td><td>$0</td><td>sames as kvrx</td><td>''</td></tr>
 <tr><td>kpfa</td><td></td><td>$0</td><td>sames as kvrx</td><td>''</td></tr>
 <tr><td>wfmu</td><td>1GB Digital Ocean</td><td>$10</td><td>billable</td><td>''</td></tr>
 <tr><td>kdvs</td><td></td><td>$0</td><td>Same as wfmu</td><td>''</td></tr>
