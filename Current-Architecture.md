@@ -19,7 +19,7 @@ Currently the stations are maintained as follows:
 <tr><td>kcrw</td><td></td><td>$0</td><td>Same as wxyc</td><td>''</td></tr>
 <tr><td>kspc</td><td></td><td>$0</td><td>Same as wxyc</td><td>''</td></tr>
 </table>
-Then there is cloud storage, which is currently Microsoft Azure, which is the most price competitive @ $0.024/gig as of july/2015.  The current monthly costs there are [computed daily here](http://indycast.net/cloud-costs.txt)
+Then there is cloud storage, which is currently Microsoft Azure, which is the most price competitive @ $0.024/gig as of july/2015.  The current monthly costs are [computed by script daily here](http://indycast.net/cloud-costs.txt).
 
 All the money is being paid by the Founder.  I need your help. [Here's how to donate](https://github.com/kristopolous/DRR/wiki/Donating-Money)
 
