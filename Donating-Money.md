@@ -12,7 +12,8 @@ Thanks.  Here's how the money you give will be spent:
 <tr><td>Month</td><td>Cost</td><td>Revenue</td><td>Net</td></tr>
 <tr><td>June 2015</td><td>$60.00</td><td>$0</td><td style='color:red'>-$60.00</td></tr>
 <tr><td>July 2015</td><td>$23.89</td><td>$0</td><td style='color:red'>-$23.89</td></tr>
-<tr><td>Balance</td><td>$83.89</td><td>$0</td><td style='color:red'>-$83.89</td></tr>
+<tr><td>August 2015</td><td>$29.85</td><td>$0</td><td style='color:red'>-$29.85</td></tr>
+<tr><td>Balance</td><td>$113.74</td><td>$0</td><td style='color:red'>-$113.74</td></tr>
 </table>
 
 For more information on these numbers see [the current network with maintainers and cost](https://github.com/kristopolous/DRR/wiki/Current-Architecture)
