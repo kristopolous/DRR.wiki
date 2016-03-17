@@ -17,8 +17,16 @@ Thanks.  Here's how the money you give will be spent:
 <tr><td>Oct 2015</td><td>$30.85</td><td>$0</td><td style='color:red'>-$30.85</td></tr>
 <tr><td>Nov 2015</td><td>$30.85</td><td>$0</td><td style='color:red'>-$30.85</td></tr>
 <tr><td>Dec 2015</td><td>$30.85</td><td>$0</td><td style='color:red'>-$30.85</td></tr>
-<tr><td>Balance</td><td>$237.74</td><td>$0</td><td style='color:red'>-$237.74</td></tr>
+<tr><td>Jan 2016</td><td>$30.00</td><td>$0</td><td style='color:red'>-$30.00</td></tr>
+<tr><td>Feb 2016</td><td>$30.00</td><td>$0</td><td style='color:red'>-$30.00</td></tr>
+<tr><td>Balance</td><td>$297.74</td><td>$0</td><td style='color:red'>-$297.74</td></tr>
 </table>
+
+### Financial Status
+Initially when I started indycast in June 2015, I was mostly living off savings.  I got a fulltime job around October 2015 after a 3-year hiatus so I can bankroll this thing for a while.  Help would be nice though
+
+### Cost reduction status
+The entire Minokawa and Nargun release cycles (covering about 4 months) were dedicated to making indycast smaller and less resource intensive. It was moved from Python 2->3 and went from multi-process to multi-thread.  The current (as of this writing) Obariyon version, started March 7, does twice-an hour monitoring of network load, system load, disk usage, memory usage, network latency, open file count, thread count, and network connection count in a hope to flatline and greatly reduce all of them.  The next step in April or May will be to consolidate the servers on to fewer machines.
 
 For more information on these numbers see [the current network with maintainers and cost](https://github.com/kristopolous/DRR/wiki/Current-Architecture)
 
