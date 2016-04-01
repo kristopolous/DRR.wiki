@@ -38,29 +38,6 @@ Generally speaking, any publicly accessible MP3 or AAC stream will do.  Most rad
  * m3u, example: http://169.237.101.239:8000/kdvs128.m3u
  * direct mp3 or aac stream
 
-## Modes
-
-There's two modes, full and on-demand
-
-### Full (Default)
-
-This system preemptively downloads the entire stream to disk 24/7 and then slices the files according to the podcast requests coming in.  The benefit of a full-archiver is that someone who just subscribed has historic content and can immediately listen to a past episode.
-
-This mode is the awesome one which allows people to 
-
- * listen to arbitrary historical time slices
- * scrub and rewind live radio
-
-It's really a nice assurance that when you are in your car listening to the radio, you don't have to worry about missing anything because everything is being conveniently archived for you.  
- 
-### On-Demand
-
-If you must, there's a lamer, more efficient system.
-
-On-Demand mode registers an intent in an SQLite3 database when a request for a certain stream is received.  Then it downloads only the period of interest.  If a request for a previous intent doesn't come again in 45 days, the SQLite3 engine expires the intent and no longer records that region.
-
-This model scales with the level of interest in a particular station.  The demands could be as little as 110MB a month if there only interest in a single half-an-hour weekly show.
-
 ## Additional Information
 
 The [server has its own readme](https://github.com/kristopolous/DRR/tree/master/server) with installation instructions.  Their are also more options supported (with sensible defaults provided) that you shouldn't have to touch.  You can see these in the `read_config` function in the [main server python](https://github.com/kristopolous/DRR/blob/master/server/indy_server.py) script.
