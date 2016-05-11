@@ -13,15 +13,15 @@ Thanks.  Here's how the money you give will be spent:
 <tr><td>June 2015</td><td>$60.00</td><td>$0</td><td style='color:red'>-$60.00</td></tr>
 <tr><td>July 2015</td><td>$23.89</td><td>$0</td><td style='color:red'>-$23.89</td></tr>
 <tr><td>August 2015</td><td>$29.85</td><td>$0</td><td style='color:red'>-$29.85</td></tr>
-<tr><td>Sept 2015</td><td>$38.85</td><td>$0</td><td style='color:red'>-$38.85</td></tr>
+<tr><td>Sept 2015</td><td>$28.85</td><td>$0</td><td style='color:red'>-$28.85</td></tr>
 <tr><td>Oct 2015</td><td>$38.85</td><td>$0</td><td style='color:red'>-$38.85</td></tr>
 <tr><td>Nov 2015</td><td>$38.85</td><td>$0</td><td style='color:red'>-$38.85</td></tr>
 <tr><td>Dec 2015</td><td>$38.85</td><td>$0</td><td style='color:red'>-$38.85</td></tr>
 <tr><td>Jan 2016</td><td>$38.33</td><td>$0</td><td style='color:red'>-$38.33</td></tr>
-<tr><td>Feb 2016</td><td>$38.42</td><td>$0</td><td style='color:red'>-$38.42</td></tr>
-<tr><td>Mar 2016</td><td>$37.92</td><td>$0</td><td style='color:red'>-$37.92</td></tr>
-<tr><td>Apr 2016</td><td>$38.77</td><td>$0</td><td style='color:red'>-$38.77</td></tr>
-<tr><td>Balance</td><td>$422.58</td><td>$0</td><td style='color:red'>-$422.58</td></tr>
+<tr><td>Feb 2016</td><td>$28.42</td><td>$0</td><td style='color:red'>-$28.42</td></tr>
+<tr><td>Mar 2016</td><td>$27.92</td><td>$0</td><td style='color:red'>-$27.92</td></tr>
+<tr><td>Apr 2016</td><td>$28.77</td><td>$0</td><td style='color:red'>-$28.77</td></tr>
+<tr><td>Balance</td><td>$382.58</td><td>$0</td><td style='color:red'>-$382.58</td></tr>
 </table>
 
 ### Financial Status
