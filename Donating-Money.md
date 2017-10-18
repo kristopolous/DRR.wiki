@@ -28,7 +28,9 @@ Thanks.  Here's how the money you give will be spent:
 Initially when I started indycast in June 2015, I was mostly living off savings.  I got a fulltime job around October 2015 after a 3-year hiatus so I can bankroll this thing for a while.  Help would be nice though
 
 ### Cost reduction status
-The entire Minokawa and Nargun release cycles (covering about 4 months) were dedicated to making indycast smaller and less resource intensive. It was moved from Python 2->3 and went from multi-process to multi-thread.  The current (as of this writing) Obariyon version, started March 7, does twice-an hour monitoring of network load, system load, disk usage, memory usage, network latency, open file count, thread count, and network connection count in a hope to flatline and greatly reduce all of them.  The next step in April or May will be to consolidate the servers on to fewer machines.
+The entire Minokawa and Nargun release cycles (covering about 4 months) were dedicated to making indycast smaller and less resource intensive. It was moved from Python 2->3 and went from multi-process to multi-thread.  The current (as of this writing) Obariyon version, started March 7, 2016 does twice-an hour monitoring of network load, system load, disk usage, memory usage, network latency, open file count, thread count, and network connection count in a hope to flatline and greatly reduce all of them.  The next step in May 2016 was to consolidate the servers on to fewer machines. 
+
+As of 2017 there's still a model that could make it work better. Multi-station servers (that is not having single self-contained station instances) would likely further reduce the overhead. Each station roughly sits at about 65 +/- 10MB of memory and at least some of that is the python world and the libraries overhead.
 
 For more information on these numbers see [the current network with maintainers and cost](https://github.com/kristopolous/DRR/wiki/Current-Architecture)
 
